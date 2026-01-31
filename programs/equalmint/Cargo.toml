@@ -1,0 +1,15 @@
+[package]
+name = "equalmint"
+version = "0.1.0"
+description = "EqualMint milestone verification protocol"
+edition = "2021"
+
+[lib]
+crate-type = ["cdylib", "lib"]
+name = "equalmint"
+
+[features]
+no-entrypoint = []
+
+[dependencies]
+anchor-lang = "0.29.0"
